@@ -9,27 +9,27 @@
 [![My Skills](https://skillicons.dev/icons?i=java,spring,postgres,mongodb,css,html,js,docker,aws,git,bash,idea,postman,vscode,figma&perline=5)](https://skillicons.dev)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-755%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-884%20hrs%2052%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 788 Bytes Used in GitHub's Storage 
+> 📦 5.6 kB Used in GitHub's Storage 
  > 
-> 🏆 295 Contributions in the Year 2026
+> 🏆 359 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 20 Public Repositories 
+> 📜 23 Public Repositories 
  > 
-> 🔑 6 Private Repositories 
+> 🔑 10 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                81 commits          ███████░░░░░░░░░░░░░░░░░░   26.64 % 
-🌆 Daytime                148 commits         ████████████░░░░░░░░░░░░░   48.68 % 
-🌃 Evening                60 commits          █████░░░░░░░░░░░░░░░░░░░░   19.74 % 
-🌙 Night                  15 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+🌞 Morning                101 commits         ██████░░░░░░░░░░░░░░░░░░░   23.99 % 
+🌆 Daytime                221 commits         █████████████░░░░░░░░░░░░   52.49 % 
+🌃 Evening                84 commits          █████░░░░░░░░░░░░░░░░░░░░   19.95 % 
+🌙 Night                  15 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
 ```
 
 
@@ -39,22 +39,22 @@
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Java                     50 hrs 26 mins      █████████████████████░░░░   83.67 % 
-SQL                      3 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-YAML                     3 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
-Markdown                 1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
-XML                      58 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+COBOLFree                2 hrs 58 mins       █████████░░░░░░░░░░░░░░░░   35.31 % 
+JCL                      2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
+Markdown                 1 hr 18 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
+Other                    1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.70 % 
+Text                     54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
 
 🔥 Editors: 
-IntelliJ IDEA            49 hrs 36 mins      █████████████████████░░░░   82.29 % 
-Copilot CLI              10 hrs 40 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.71 % 
+Claude Code              5 hrs 13 mins       ████████████████░░░░░░░░░   62.03 % 
+VS Code                  3 hrs 11 mins       █████████░░░░░░░░░░░░░░░░   37.97 % 
 
 💻 Operating System: 
-Windows                  60 hrs 17 mins      █████████████████████████   100.00 % 
+Windows                  8 hrs 24 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 31/10/2026 21:46:36 UTC
+ Last Updated on 20/12/2026 14:31:49 UTC
 <!--END_SECTION:waka-->
 
 
