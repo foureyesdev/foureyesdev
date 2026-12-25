@@ -39,22 +39,22 @@
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-JCL                      2 hrs 4 mins        █████████░░░░░░░░░░░░░░░░   34.80 % 
-COBOLFree                1 hr 50 mins        ████████░░░░░░░░░░░░░░░░░   30.63 % 
-Markdown                 1 hr 6 mins         █████░░░░░░░░░░░░░░░░░░░░   18.61 % 
-Other                    30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
-Text                     22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+JCL                      1 hr 46 mins        ███████████████░░░░░░░░░░   60.30 % 
+Markdown                 31 mins             █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
+COBOLFree                24 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
+Other                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
+JavaScript               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 41 mins       ███████████████░░░░░░░░░░   61.79 % 
-VS Code                  2 hrs 17 mins       ██████████░░░░░░░░░░░░░░░   38.21 % 
+Claude Code              1 hr 29 mins        █████████████░░░░░░░░░░░░   50.62 % 
+VS Code                  1 hr 27 mins        ████████████░░░░░░░░░░░░░   49.38 % 
 
 💻 Operating System: 
-Windows                  5 hrs 59 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 56 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 24/12/2026 23:08:53 UTC
+ Last Updated on 25/12/2026 23:06:16 UTC
 <!--END_SECTION:waka-->
 
 
